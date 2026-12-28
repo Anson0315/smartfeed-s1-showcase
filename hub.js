@@ -21,7 +21,7 @@
       open3d: "Open 3D Exploded View",
       open3dLoading: "Open 3D Exploded View (Loading…)",
       download: "Download Video (MP4)",
-      meta1: "96s 1080p Intro · English Audio / EN & ES Subtitles",
+      meta1: "96s HD Intro · English Audio / EN & ES Subtitles",
       meta2: "44 Interactive Components · 360° Panorama",
       meta3: "Weighing, RFID, Dosing & Washdown Tilt",
       viewerBtn: "Intro Video",
@@ -35,7 +35,7 @@
       open3d: "Abrir vista 3D interactiva",
       open3dLoading: "Abrir vista 3D interactiva (Cargando…)",
       download: "Descargar video (MP4)",
-      meta1: "96 s 1080p · Audio en inglés / Subtítulos EN y ES",
+      meta1: "96 s HD · Audio en inglés / Subtítulos EN y ES",
       meta2: "44 componentes interactivos · Panorama 360°",
       meta3: "Pesaje, RFID, dosificación y plataforma abatible",
       viewerBtn: "Ver video",
@@ -74,6 +74,7 @@
   }
 
   function show3D() {
+    if (typeof window.__start3dFetch === "function") window.__start3dFetch();
     const hub = document.getElementById("videoHub");
     const vid = document.getElementById("introVideo");
     if (vid && !vid.paused) {
