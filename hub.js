@@ -45,8 +45,8 @@
   };
 
   function getLang() {
-    const l = document.documentElement.dataset.lang || "zh";
-    return I18N[l] ? l : "zh";
+    const l = document.documentElement.dataset.lang || "en";
+    return I18N[l] ? l : "en";
   }
 
   function is3dReady() {
